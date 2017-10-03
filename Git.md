@@ -1,3 +1,21 @@
+Commande de base : <br/>
+Git Status : Permet la verification de l'etat de GIT <br/>
+Git add : [CONTENU]: Ajout du fichier pour le prochain commit <br/>
+Git commit [-m "VOTREMESSAGE"] : Ajout d'une etape dans l'arbre et explication de la modification. <br/>
+Git push : Envoi de la modification vers le "serveur"( C'est pas les bon termes) <br/>
+<br/>
+SUPER TUTO ! <br/>
+<br/>
+https://www.grafikart.fr/formations/git <br/>
+
+
+
+
+
+
+
+
+
 git est un logiciel de gestion de versions décentralisé. C'est un logiciel libre créé par Linus Torvalds, auteur du noyau Linux, et distribué selon les termes de la licence publique générale GNU version 2. En 2016, il s’agit du logiciel de gestion de versions le plus populaire qui est utilisé par plus de douze millions de personnes.
 Il se distingue par sa rapidité et sa gestion des branches qui permettent de développer en parallèle de nouvelles fonctionnalités.
 Une des particularités de Git, c’est l’existence de sites web collaboratifs basés sur Git comme GitHub. GitHub, par exemple, est très connu et utilisé par de nombreux projets : jQuery, Symfony, Ruby on Rails…
@@ -21,12 +39,4 @@ cloner un dépôt est plus long que récupérer une version pour une gestion de 
 il n'y a pas de système de lock (ce qui peut poser des problèmes pour des données binaires qui ne se fusionnent pas).
 
 
-Commande de base : 
-Git Status : Permet la verification de l'etat de GIT
-Git add : [CONTENU]: Ajout du fichier pour le prochain commit
-Git commit [-m "VOTREMESSAGE"] : Ajout d'une etape dans l'arbre et explication de la modification.
-Git push : Envoi de la modification vers le "serveur"( C'est pas les bon termes)
 
-SUPER TUTO !
-
-https://www.grafikart.fr/formations/git
