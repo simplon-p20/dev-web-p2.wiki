@@ -19,3 +19,14 @@ permet toutefois de garder un dépôt de référence contenant les versions livr
 **Désavantages :**
 cloner un dépôt est plus long que récupérer une version pour une gestion de version décentralisée car tout l'historique est copié (ce qui est toutefois un avantage par la suite) ;
 il n'y a pas de système de lock (ce qui peut poser des problèmes pour des données binaires qui ne se fusionnent pas).
+
+
+Commande de base : 
+Git Status : Permet la verification de l'etat de GIT
+Git add : [CONTENU]: Ajout du fichier pour le prochain commit
+Git commit [-m "VOTREMESSAGE"] : Ajout d'une etape dans l'arbre et explication de la modification.
+Git push : Envoi de la modification vers le "serveur"( C'est pas les bon termes)
+
+SUPER TUTO !
+
+https://www.grafikart.fr/formations/git
