@@ -1,4 +1,4 @@
-Documentation GIT : https://git-scm.com/docs/git-commit
+Documentation GIT : https://git-scm.com/docs
 
 #Utilisation de GIT
 Commande de base : <br/>
