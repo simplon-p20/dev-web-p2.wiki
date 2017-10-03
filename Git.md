@@ -1,3 +1,4 @@
+#Utilisation de GIT
 Commande de base : <br/>
 Git Status : Permet la verification de l'etat de GIT <br/>
 Git add : [CONTENU]: Ajout du fichier pour le prochain commit <br/>
@@ -7,9 +8,9 @@ Git push : Envoi de la modification vers le "serveur"( C'est pas les bon termes)
 SUPER TUTO ! <br/>
 <br/>
 https://www.grafikart.fr/formations/git <br/>
-
-
-
+<br/><br/><br/><br/>
+#---------------------- Histoire et culture GIT ----------------------
+<br/>
 
 
 
