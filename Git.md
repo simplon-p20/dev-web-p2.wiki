@@ -1,3 +1,5 @@
+Documentation GIT : https://git-scm.com/docs/git-commit
+
 #Utilisation de GIT
 Commande de base : <br/>
 Git Status : Permet la verification de l'etat de GIT <br/>
