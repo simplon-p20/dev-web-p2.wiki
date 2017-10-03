@@ -1,0 +1,3 @@
+Symfony est un ensemble de composants PHP ainsi qu'un framework MVC libre écrit en PHP. Il fournit des fonctionnalités modulables et adaptables qui permettent de faciliter et d’accélérer le développement d'un site web.
+
+En programmation informatique, un framework, cadre applicatif, cadre d'applications, cadriciel, socle d'applications ou encore une infrastructure de développement désigne un ensemble cohérent de composants logiciels structurels, qui sert à créer les fondations ainsi que les grandes lignes de tout ou d’une partie d'un logiciel (architecture)
