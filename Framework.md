@@ -1,0 +1,1 @@
+En programmation informatique, un framework, cadre applicatif, cadre d'applications, cadriciel, socle d'applications ou encore une infrastructure de développement désigne un ensemble cohérent de composants logiciels structurels, qui sert à créer les fondations ainsi que les grandes lignes de tout ou d’une partie d'un logiciel (architecture)
