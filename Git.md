@@ -8,6 +8,7 @@ La gestion de versions (en anglais version control ou revision control) consiste
 Cette activité étant fastidieuse et relativement complexe, un appui logiciel est presque indispensable
 La gestion de versions décentralisée consiste à voir l'outil de gestion de versions comme un outil permettant à chacun de travailler à son rythme, de façon désynchronisée des autres, puis d'offrir un moyen à ces développeurs de s'échanger leur travaux respectifs. De fait, il existe plusieurs dépôts pour un même logiciel. Ce système est très utilisé par les logiciels libres.
 Par exemple, GNU Arch, Git et Mercurial sont des logiciels de gestion de versions décentralisée.
+
 **Avantages de la gestion décentralisée :**
 * Permet de ne pas être dépendant d'une seule machine comme point de défaillance ;
 * Permet aux contributeurs de travailler sans être connecté au gestionnaire de version ;
