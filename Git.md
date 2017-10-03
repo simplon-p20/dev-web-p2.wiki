@@ -8,13 +8,13 @@ La gestion de versions (en anglais version control ou revision control) consiste
 Cette activité étant fastidieuse et relativement complexe, un appui logiciel est presque indispensable
 La gestion de versions décentralisée consiste à voir l'outil de gestion de versions comme un outil permettant à chacun de travailler à son rythme, de façon désynchronisée des autres, puis d'offrir un moyen à ces développeurs de s'échanger leur travaux respectifs. De fait, il existe plusieurs dépôts pour un même logiciel. Ce système est très utilisé par les logiciels libres.
 Par exemple, GNU Arch, Git et Mercurial sont des logiciels de gestion de versions décentralisée.
-Avantages de la gestion décentralisée :
-permet de ne pas être dépendant d'une seule machine comme point de défaillance ;
-permet aux contributeurs de travailler sans être connecté au gestionnaire de version ;
-permet la participation à un projet sans nécessiter les permissions par un responsable du projet (les droits de commit/soumission peuvent donc être donnés après avoir démontré son travail et non pas avant) ;
-la plupart des opérations sont plus rapides car réalisées en local (sans accès réseau) ;
-permet le travail privé pour réaliser des brouillons sans devoir publier ses modifications et gêner les autres contributeurs ;
+**Avantages de la gestion décentralisée :**
+* Permet de ne pas être dépendant d'une seule machine comme point de défaillance ;
+* Permet aux contributeurs de travailler sans être connecté au gestionnaire de version ;
+* Permet la participation à un projet sans nécessiter les permissions par un responsable du projet (les droits de Commit/soumission peuvent donc être donnés après avoir démontré son travail et non pas avant) ;
+* La plupart des opérations sont plus rapides car réalisées en local (sans accès réseau) ;
+* Permet le travail privé pour réaliser des brouillons sans devoir publier ses modifications et gêner les autres contributeurs ;
 permet toutefois de garder un dépôt de référence contenant les versions livrées d'un projet.
-Désavantages :
+**Désavantages :**
 cloner un dépôt est plus long que récupérer une version pour une gestion de version décentralisée car tout l'historique est copié (ce qui est toutefois un avantage par la suite) ;
 il n'y a pas de système de lock (ce qui peut poser des problèmes pour des données binaires qui ne se fusionnent pas).
