@@ -1,0 +1,1 @@
+Documentation sur l'ensemble des langages : http://devdocs.io
