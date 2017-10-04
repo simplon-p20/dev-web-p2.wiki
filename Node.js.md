@@ -9,4 +9,4 @@ On peut toujours utiliser du JavaScript côté client pour manipuler la page HTM
 Node.js offre un environnement côté serveur qui nous permet aussi d'utiliser le langage JavaScript pour générer des pages web. 
 Il vient en remplacement de langages serveur comme PHP, Java EE, etc.
 
-![](https://www.google.fr/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiYxNO3ydbWAhUFChoKHZ-tDuwQjRwIBw&url=https%3A%2F%2Fopenclassrooms.com%2Fcourses%2Fdes-applications-ultra-rapides-avec-node-js%2Fnode-js-mais-a-quoi-ca-sert&psig=AOvVaw3fsQA-XPNfgW2zDx5LDmF8&ust=1507192954572912)
+![](https://user.oc-static.com/files/421001_422000/421108.png)
