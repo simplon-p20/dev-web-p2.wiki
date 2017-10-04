@@ -6,5 +6,5 @@ Démocratie ouverte, système numérique de contrôle-commande
 Partisans du RERO: Release early, release often en français : publiez tôt, publiez souvent) est une philosophie de développement logiciel qui souligne l'importance de diffusions (release) précoces et fréquentes pour créer une boucle de rétroaction rapide entre les développeurs d'une part et les testeurs et les utilisateurs d'autre part. Elle s'oppose à la stratégie traditionnelle de diffusion basée sur les nouvelles fonctionnalités (feature-based).
 Mis à jour du google V8 ( moteur d'exécution) 
 
-C’est un modèle d’open source
+C’est un modèle d’open source:
 “Individuals making significant and valuable contributions are given commit-access to the project to contribute as they see fit. This project is more like an open wiki than a standard guarded open source project.”
