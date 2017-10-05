@@ -1,0 +1,4 @@
+- Installer Xcode (depuis le Mac App Store)
+- Installer Homebrew (ligne de commande)
+- Installer Ruby (ligne de commande)
+- Installer Jekyll
